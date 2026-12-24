@@ -39,6 +39,8 @@ next-env.d.ts
 .idea
 # Superpowers brainstorm scratch
 .superpowers/
+# Local planning notes
+/docs/
 # Editor launch config
 .claude/
 
